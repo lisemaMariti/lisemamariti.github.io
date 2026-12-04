@@ -1,0 +1,1 @@
+Open index.html in a browser or use VS Code Live Server. Static website; deploy the contents of this folder to GitHub Pages. CV is in assets/. The abstract hero is CSS/SVG, not a photograph. Project screenshots are original supplied assets.
